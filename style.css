@@ -1,0 +1,77 @@
+/* --- Importar Fuente --- */
+@import url('https://fonts.googleapis.com/css2?family=Inter:wght@400;500;700&display=swap');
+
+/* --- Reset Básico y Estilos Globales --- */
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+body {
+    font-family: 'Inter', sans-serif;
+    background-color: #111827; /* Gris oscuro casi negro */
+    color: #E5E7EB; /* Gris claro */
+    line-height: 1.6;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    min-height: 100vh;
+    padding: 20px;
+}
+
+/* --- Contenedor Principal --- */
+.container {
+    max-width: 800px;
+    width: 100%;
+    text-align: center;
+}
+
+/* --- Encabezado --- */
+header h1 {
+    font-size: 2.5rem;
+    font-weight: 700;
+    color: #FFFFFF;
+    margin-bottom: 0.5rem;
+}
+
+header .subtitle {
+    font-size: 1.2rem;
+    color: #60A5FA; /* Azul claro */
+    margin-bottom: 2rem;
+}
+
+/* --- Contenido Principal --- */
+main .card {
+    background-color: #1F2937; /* Gris oscuro */
+    padding: 2rem;
+    border-radius: 12px;
+    border: 1px solid #374151; /* Borde sutil */
+    box-shadow: 0 4px 6px rgba(0, 0, 0, 0.1);
+}
+
+main h2 {
+    font-size: 1.8rem;
+    font-weight: 700;
+    color: #FFFFFF;
+    margin-bottom: 1rem;
+}
+
+main p {
+    font-size: 1rem;
+    color: #D1D5DB; /* Gris medio */
+}
+
+main p:not(:last-child) {
+    margin-bottom: 1rem;
+}
+
+
+/* --- Pie de Página --- */
+footer {
+    margin-top: 2rem;
+    padding-top: 1rem;
+    border-top: 1px solid #374151;
+    font-size: 0.9rem;
+    color: #6B7280; /* Gris oscuro */
+}
